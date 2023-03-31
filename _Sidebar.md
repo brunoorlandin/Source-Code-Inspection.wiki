@@ -1,2 +1,2 @@
-- [Página inicial](https://github.com/brunoorlandin/Source-Code-Inspection/wiki/Home-Ticket-Machine-Inspe%C3%A7%C3%A3o)
+- [Página inicial](https://github.com/brunoorlandin/Source-Code-Inspection/wiki)
 - [2. Projeto Orientado a Objetos](https://github.com/brunoorlandin/Source-Code-Inspection/wiki/2.-Projeto-Orientado-a-Objetos)
