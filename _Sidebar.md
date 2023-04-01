@@ -1,2 +1,3 @@
 - [Página inicial](https://github.com/brunoorlandin/Source-Code-Inspection/wiki)
 - [2. Projeto Orientado a Objetos](https://github.com/brunoorlandin/Source-Code-Inspection/wiki/2.-Projeto-Orientado-a-Objetos)
+- [4. Referências](https://github.com/brunoorlandin/Source-Code-Inspection/wiki/4.-Refer%C3%AAncias)
